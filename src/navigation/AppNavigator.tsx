@@ -1,6 +1,6 @@
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import HomeScreen from '../screens/HomeScreen';
-import AlbumDetailScreen from '../screens/AlbumDetailScreen';
+import AlbumDetailScreen from '../screens/AlbumDetailsScreen';
 
 const Stack = createNativeStackNavigator();
 

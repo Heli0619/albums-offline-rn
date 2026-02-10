@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { FlatList, View, Text } from 'react-native';
+import { FlatList, } from 'react-native';
 import NetInfo from '@react-native-community/netinfo';
 import { fetchAlbums } from '../api/itunesApi';
 import { saveAlbums, getAlbums } from '../storage/albumStorage';
